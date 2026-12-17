@@ -1,6 +1,6 @@
 
 
-# Hi, I'm Snehal 👋
+# Hi, I'm Snehal 
 
 ### Computer Science & Engineering Student | Aspiring AI Engineer
 
